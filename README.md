@@ -82,31 +82,31 @@ However, I couldn't determine from these four records whether anything malicious
 
 This screenshot shows the imported EVTX file and the four events available for investigation.
 
-![Evidence Loaded](01%20Evidence%20Loaded.png)
+![Evidence Loaded](screenshots/01%20Evidence%20Loaded.png)
 
 ### 2. Investigating the Failed Login
 
 This event showed the failed login for IEUser, including the incorrect password status and Chrome process information.
 
-![Failed Login](02%20Failed%20Login.png)
+![Failed Login](screenshots/02%20Failed%20Login.png)
 
 ### 3. Reviewing the Service Login
 
 This screenshot shows the successful login for the SYSTEM account using Logon Type 5.
 
-![Successful Service Login](03%20Successful%20Service%20Login.png)
+![Successful Service Login](screenshots/03%20Successful%20Service%20Login.png)
 
 ### 4. Reviewing the Successful Interactive Login
 
 This event showed IEUser successfully logging in with an interactive login and no elevated token.
 
-![Successful Interactive Login](04%20Successful%20Interactive%20Login.png)
+![Successful Interactive Login](screenshots/04%20Successful%20Interactive%20Login.png)
 
 ### 5. Comparing the Elevated Login
 
 The final event showed another successful interactive login for IEUser, but this time the elevated token was enabled.
 
-![Elevated Login](05%20Successful%20Interactive%20Login.png)
+![Elevated Login](screenshots/05%20Successful%20Interactive%20Login%20Elevated.png)
 
 ## Did Everything Work?
 
